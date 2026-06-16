@@ -1,0 +1,84 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# VSCode
+
+.vscode/
+
+# JetBrains IDEs
+
+.idea/
+
+# Python Packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+
+*.spec
+
+# Logs
+
+*.log
+
+# SQLite Databases
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables
+
+.env
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Temporary Files
+
+*.tmp
+*.bak
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# macOS
+
+.DS_Store
+
+# Project-specific Generated Files
+
+exports/
+generated/
+cache/
+temp/
+
+# Qt Designer
+
+*.pyc
