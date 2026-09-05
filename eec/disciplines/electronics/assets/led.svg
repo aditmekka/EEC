@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200">
+  <rect x="1" y="1" width="458" height="198" rx="10" fill="#ffffff" stroke="#e0e4ea"/>
+  <g stroke="#374151" stroke-width="2" fill="none">
+    <path d="M30 40 H90"/>
+    <path d="M160 40 H215"/>
+    <path d="M255 40 H320 V70"/>
+  </g>
+  <rect x="90" y="30" width="70" height="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+  <circle cx="320" cy="40" r="4" fill="#374151"/>
+  <path d="M215 40 L255 40 L235 20 Z" fill="#ffd166" stroke="#374151" stroke-width="2"/>
+  <path d="M235 20 V60" stroke="#374151" stroke-width="2"/>
+  <path d="M255 25 L275 12 M255 32 L275 19 M255 39 L275 26" stroke="#374151" stroke-width="2"/>
+  <path d="M320 70 H300 M320 70 H340 M320 78 H290 M320 78 H350" stroke="#374151" stroke-width="2"/>
+  <text x="30" y="30" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">Vs</text>
+  <text x="112" y="24" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">R</text>
+  <text x="228" y="80" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">LED</text>
+  <text x="294" y="110" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">GND</text>
+</svg>

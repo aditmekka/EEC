@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230">
+  <rect x="1" y="1" width="458" height="228" rx="10" fill="#ffffff" stroke="#e0e4ea"/>
+  <g stroke="#374151" stroke-width="2" fill="none">
+    <path d="M30 40 H120"/>
+    <path d="M120 40 V75"/>
+    <path d="M120 139 V180"/>
+    <path d="M200 40 V75"/>
+    <path d="M200 115 V180"/>
+    <path d="M120 180 H200"/>
+    <path d="M120 40 H420"/>
+  </g>
+  <path d="M120 75 A 16 16 0 0 1 120 107 A 16 16 0 0 1 120 139" stroke="#374151" stroke-width="2" fill="none"/>
+  <path d="M184 75 H216" stroke="#374151" stroke-width="2.5"/>
+  <path d="M184 115 H216" stroke="#374151" stroke-width="2.5"/>
+  <circle cx="120" cy="40" r="4" fill="#374151"/>
+  <circle cx="200" cy="40" r="4" fill="#374151"/>
+  <path d="M160 180 H144 M160 180 H176 M160 188 H130 M160 188 H190" stroke="#374151" stroke-width="2"/>
+  <text x="140" y="115" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">L</text>
+  <text x="222" y="100" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">C</text>
+  <text x="30" y="30" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">Vin</text>
+  <text x="420" y="30" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">Vout</text>
+  <text x="128" y="208" font-family="Segoe UI,sans-serif" font-size="14" fill="#111827">GND</text>
+</svg>

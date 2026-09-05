@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+from pathlib import Path
 
 from eec.core.registry import Calculator, FieldSpec
 from eec.lib import units
@@ -10,6 +11,10 @@ from eec.disciplines.electronics.tables import e_series as _es
 
 SQRT2 = math.sqrt(2.0)
 fmt = units.format_eng
+
+
+def _asset(name: str) -> str:
+    return str(Path(__file__).resolve().parent.parent / "assets" / name)
 
 
 def _s(label, formula, result):
@@ -186,6 +191,7 @@ divider = Calculator(
         FieldSpec("R2", "Lower resistor (R2)", unit="Ω", required=True),
     ],
     compute=_divider_compute,
+    diagram=_asset("divider.svg"),
 )
 
 
@@ -232,6 +238,7 @@ led_resistor = Calculator(
         FieldSpec("I", "LED current", unit="A", required=True, default="20m"),
     ],
     compute=_led_compute,
+    diagram=_asset("led.svg"),
 )
 
 

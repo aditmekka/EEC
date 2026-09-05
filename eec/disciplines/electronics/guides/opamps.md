@@ -11,6 +11,8 @@ resistor and **R1** the input/ground resistor.
 
 ## Non-inverting amplifier
 
+![Non-inverting amplifier](../assets/opamp_noninverting.svg)
+
 - Gain **G = 1 + Rf / R1**
 - Output in phase with input
 - Input impedance ≈ op-amp input impedance (very high)
@@ -18,12 +20,16 @@ resistor and **R1** the input/ground resistor.
 
 ## Inverting amplifier
 
+![Inverting amplifier](../assets/opamp_inverting.svg)
+
 - Gain **G = −Rf / R1**  (inverts phase)
 - Input impedance ≈ R1 (loads the source)
 - Equal-R: Rf = R1 gives a −1 buffer (inverter)
 - For a given gain the input resistor sets how hard the source is loaded
 
 ## Difference (differential) amplifier
+
+![Differential amplifier](../assets/opamp_differential.svg)
 
 With R3 = R1 and R4 = Rf:
 

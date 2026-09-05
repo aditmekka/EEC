@@ -41,10 +41,12 @@ class Calculator(Tool):
 
     kind = "calculator"
 
-    def __init__(self, id_, title, category, description="", fields=None, compute=None):
+    def __init__(self, id_, title, category, description="", fields=None, compute=None,
+                 diagram: str = ""):
         super().__init__(id_, title, category, description)
         self.fields: List[FieldSpec] = list(fields or [])
         self.compute = compute
+        self.diagram = diagram  # optional path to an SVG schematic
 
 
 class ReferenceTool(Tool):

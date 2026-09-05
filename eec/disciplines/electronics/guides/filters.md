@@ -16,6 +16,8 @@ Decibel facts:
 
 ## First-order low-pass (RC)
 
+![RC low-pass](../assets/rc.svg)
+
 - **fc = 1 ÷ (2π·R·C)**
 - Above fc the gain falls at −20 dB/decade
 - Choose C first (standard value), then R = 1 ÷ (2π·fc·C)
@@ -30,6 +32,8 @@ Decibel facts:
 - **fc = R ÷ (2π·L)** — series R-L or parallel R-L with the same formula
 
 ## Second-order active low-pass (Sallen-Key)
+
+![Sallen-Key low-pass](../assets/sallenkey_lp.svg)
 
 Equal-component form (C1 = C2 = C, R1 = R2 = R):
 

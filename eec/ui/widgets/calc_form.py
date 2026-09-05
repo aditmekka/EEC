@@ -16,6 +16,7 @@ from PySide6.QtWidgets import (
 
 from eec.core.registry import Calculator, FieldSpec
 from .result_panel import ResultPanel
+from .schematic_view import SchematicView
 from .value_input import ValueInput
 
 
@@ -43,6 +44,12 @@ class CalcForm(QWidget):
             desc.setObjectName("toolDesc")
             desc.setWordWrap(True)
             column.addWidget(desc)
+
+        if spec.diagram:
+            ref_label = QLabel("Circuit reference")
+            ref_label.setObjectName("subtext")
+            column.addWidget(ref_label)
+            column.addWidget(SchematicView(spec.diagram))
 
         form_host = QWidget()
         form = QFormLayout(form_host)

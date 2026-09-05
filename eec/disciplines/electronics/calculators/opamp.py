@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+from pathlib import Path
 
 from eec.core.registry import Calculator, FieldSpec
 from eec.lib import units
@@ -9,6 +10,10 @@ from eec.lib.calc import CalcOut, CalcStep
 from eec.disciplines.electronics.tables import e_series as _es
 
 fmt = units.format_eng
+
+
+def _asset(name: str) -> str:
+    return str(Path(__file__).resolve().parent.parent / "assets" / name)
 
 
 def _s(label, formula, result):
@@ -52,6 +57,7 @@ noninverting = Calculator(
         FieldSpec("Vin", "Input voltage (optional)", unit="V"),
     ],
     compute=_noninverting_compute,
+    diagram=_asset("opamp_noninverting.svg"),
 )
 
 
@@ -88,6 +94,7 @@ inverting = Calculator(
         FieldSpec("Vin", "Input voltage (optional)", unit="V"),
     ],
     compute=_inverting_compute,
+    diagram=_asset("opamp_inverting.svg"),
 )
 
 
@@ -125,6 +132,7 @@ differential = Calculator(
         FieldSpec("R2", "R2 (feedback)", unit="Ω", required=True, default="10k"),
     ],
     compute=_differential_compute,
+    diagram=_asset("opamp_differential.svg"),
 )
 
 
@@ -169,6 +177,7 @@ summing = Calculator(
         FieldSpec("Rf", "Feedback Rf", unit="Ω", required=True, default="10k"),
     ],
     compute=_summing_compute,
+    diagram=_asset("opamp_summing.svg"),
 )
 
 
@@ -216,6 +225,7 @@ sallenkey_lp = Calculator(
         FieldSpec("C", "Capacitance (both C1=C2)", unit="F", required=True, default="100n"),
     ],
     compute=_sallenkey_lp_compute,
+    diagram=_asset("sallenkey_lp.svg"),
 )
 
 

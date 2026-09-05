@@ -2,12 +2,17 @@
 from __future__ import annotations
 
 import math
+from pathlib import Path
 
 from eec.core.registry import Calculator, FieldSpec
 from eec.lib import units
 from eec.lib.calc import CalcOut, CalcStep
 
 fmt = units.format_eng
+
+
+def _asset(name: str) -> str:
+    return str(Path(__file__).resolve().parent.parent / "assets" / name)
 
 
 def _s(label, formula, result):
@@ -92,6 +97,7 @@ rc_circuit = Calculator(
         FieldSpec("C", "Capacitance", unit="F", required=True, default="100n"),
     ],
     compute=_rc_compute,
+    diagram=_asset("rc.svg"),
 )
 
 
@@ -120,6 +126,7 @@ rl_circuit = Calculator(
         FieldSpec("L", "Inductance", unit="H", required=True, default="10m"),
     ],
     compute=_rl_compute,
+    diagram=_asset("rl.svg"),
 )
 
 
@@ -150,6 +157,7 @@ lc_resonant = Calculator(
         FieldSpec("C", "Capacitance", unit="F", required=True, default="100p"),
     ],
     compute=_lc_compute,
+    diagram=_asset("lc.svg"),
 )
 
 
