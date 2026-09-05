@@ -42,6 +42,7 @@ _COLORS_DARK = {
 # Tokens ($BG, $SURFACE, ...) are replaced at runtime so CSS braces stay untouched.
 _QSS = """
 QMainWindow, QWidget#central { background: $BG; color: $TEXT; }
+QStackedWidget { background: $BG; }
 QLabel { background: transparent; color: $TEXT; }
 
 QWidget#sidebar { background: $SURFACE2; border-right: 1px solid $BORDER; }
@@ -97,10 +98,10 @@ QLabel#primaryValue { font-size: 22px; font-weight: 700; }
 QLabel#stepsText { color: $TEXT; font-size: 12px; }
 QLabel#notesText { color: $SUB; font-size: 12px; }
 
-QScrollArea { background: transparent; border: none; }
-QScrollArea > QWidget > QWidget { background: transparent; }
+QScrollArea { background: $BG; border: none; }
+QScrollArea > QWidget > QWidget { background: $BG; }
 
-QTreeWidget { background: transparent; border: none; outline: none; }
+QTreeWidget { background: $BG; border: none; outline: none; }
 QTreeWidget::item { height: 26px; padding: 2px 6px; border-radius: 4px; }
 QTreeWidget::item:selected { background: $ACCENT; color: #ffffff; }
 QTreeWidget::item:hover:!selected { background: $HOVER; }
