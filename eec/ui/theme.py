@@ -112,8 +112,8 @@ QHeaderView::section { background: $SURFACE2; color: $SUB; border: none;
     border-bottom: 1px solid $BORDER; padding: 6px; font-weight: 600; }
 QTableWidget::item { padding: 2px 6px; }
 
-QTextBrowser { background: $SURFACE; border: 1px solid $BORDER; border-radius: 8px;
-    padding: 12px; }
+QTextBrowser { background: $SURFACE; color: $TEXT; border: 1px solid $BORDER;
+    border-radius: 8px; padding: 12px; }
 QRadioButton { spacing: 8px; }
 QGroupBox { border: 1px solid $BORDER; border-radius: 8px; margin-top: 12px;
     padding-top: 8px; }

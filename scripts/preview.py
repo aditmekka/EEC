@@ -78,6 +78,11 @@ def main():
     app.processEvents()
     shots["calculator_opamp"] = electronics.stack.currentWidget()
 
+    # A design guide (markdown view) — check text contrast
+    electronics.open_tool("guide_filters")
+    app.processEvents()
+    shots["guide_filters"] = electronics.stack.currentWidget()
+
     # Overview page of the electronics discipline
     electronics._show_overview()
     window.stack.setCurrentWidget(electronics)

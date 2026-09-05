@@ -5,6 +5,7 @@ import html
 import re
 from pathlib import Path
 
+from PySide6.QtGui import QPalette
 from PySide6.QtWidgets import QTextBrowser, QVBoxLayout, QWidget
 
 
@@ -95,9 +96,12 @@ class MarkdownView(QWidget):
         except OSError:
             text = f"*Could not load guide:* `{path}`"
         body = render_markdown(text)
+        text_color = self.view.palette().color(QPalette.Text).name()
+        bg_color = self.view.palette().color(QPalette.Base).name()
         self.view.setHtml(
             "<style>"
-            "body{font-family:Segoe UI,sans-serif;} "
+            f"body{{font-family:Segoe UI,sans-serif;color:{text_color};"
+            f"background:{bg_color};}} "
             "h1,h2,h3{color:inherit;} code{font-family:Consolas,monospace;"
             "background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;} "
             "table{border-collapse:collapse;} td,th{border:1px solid rgba(127,127,127,.3);"
