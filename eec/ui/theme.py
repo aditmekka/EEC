@@ -101,10 +101,11 @@ QLabel#notesText { color: $SUB; font-size: 12px; }
 QScrollArea { background: $BG; border: none; }
 QScrollArea > QWidget > QWidget { background: $BG; }
 
-QTreeWidget { background: $BG; border: none; outline: none; }
-QTreeWidget::item { height: 26px; padding: 2px 6px; border-radius: 4px; }
+QTreeWidget { background: $BG; color: $TEXT; border: none; outline: none; }
+QTreeWidget::item { color: $TEXT; height: 26px; padding: 2px 6px; border-radius: 4px; }
 QTreeWidget::item:selected { background: $ACCENT; color: #ffffff; }
 QTreeWidget::item:hover:!selected { background: $HOVER; }
+QTreeWidget::branch { background: transparent; }
 
 QTableWidget { background: $SURFACE; border: 1px solid $BORDER; border-radius: 6px;
     gridline-color: $BORDER; selection-background-color: $ACCENT; selection-color: #fff; }
@@ -114,6 +115,13 @@ QTableWidget::item { padding: 2px 6px; }
 
 QTextBrowser { background: $SURFACE; color: $TEXT; border: 1px solid $BORDER;
     border-radius: 8px; padding: 12px; }
+
+QTabWidget::pane { border: 1px solid $BORDER; border-radius: 8px; background: $SURFACE; }
+QTabBar::tab { background: transparent; color: $SUB; border: 1px solid $BORDER;
+    border-top-left-radius: 6px; border-top-right-radius: 6px; padding: 6px 14px;
+    margin-right: 3px; }
+QTabBar::tab:selected { background: $ACCENT; color: #ffffff; border-color: $ACCENT; }
+QTabBar::tab:hover:!selected { background: $HOVER; }
 QRadioButton { spacing: 8px; }
 QGroupBox { border: 1px solid $BORDER; border-radius: 8px; margin-top: 12px;
     padding-top: 8px; }
