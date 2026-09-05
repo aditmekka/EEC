@@ -15,6 +15,10 @@ ENV/
 
 .vscode/
 
+# Preview/rendered images
+
+preview/
+
 # JetBrains IDEs
 
 .idea/
