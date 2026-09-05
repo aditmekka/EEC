@@ -22,9 +22,25 @@ def apply_theme(app: QApplication, dark: bool) -> None:
         palette.setColor(QPalette.Highlight, QColor("#4f8cff"))
         palette.setColor(QPalette.HighlightedText, QColor("#ffffff"))
         palette.setColor(QPalette.Link, QColor("#6ea8ff"))
-        app.setPalette(palette)
     else:
-        app.setPalette(app.style().standardPalette())
+        # Build the light palette explicitly rather than using the system's
+        # standard palette — on a Windows dark-mode machine that palette has
+        # light text colors, which would render invisible on our light UI.
+        palette = QPalette()
+        palette.setColor(QPalette.Window, QColor("#f4f5f7"))
+        palette.setColor(QPalette.WindowText, QColor("#20242e"))
+        palette.setColor(QPalette.Base, QColor("#ffffff"))
+        palette.setColor(QPalette.AlternateBase, QColor("#eef0f4"))
+        palette.setColor(QPalette.ToolTipBase, QColor("#ffffff"))
+        palette.setColor(QPalette.ToolTipText, QColor("#20242e"))
+        palette.setColor(QPalette.Text, QColor("#20242e"))
+        palette.setColor(QPalette.Button, QColor("#eef0f4"))
+        palette.setColor(QPalette.ButtonText, QColor("#20242e"))
+        palette.setColor(QPalette.BrightText, QColor("#d64545"))
+        palette.setColor(QPalette.Highlight, QColor("#2f6feb"))
+        palette.setColor(QPalette.HighlightedText, QColor("#ffffff"))
+        palette.setColor(QPalette.Link, QColor("#2f6feb"))
+    app.setPalette(palette)
     app.setStyleSheet(_qss(dark))
 
 
@@ -111,7 +127,7 @@ QTableWidget { background: $SURFACE; border: 1px solid $BORDER; border-radius: 6
     gridline-color: $BORDER; selection-background-color: $ACCENT; selection-color: #fff; }
 QHeaderView::section { background: $SURFACE2; color: $SUB; border: none;
     border-bottom: 1px solid $BORDER; padding: 6px; font-weight: 600; }
-QTableWidget::item { padding: 2px 6px; }
+QTableWidget::item { color: $TEXT; padding: 2px 6px; }
 
 QTextBrowser { background: $SURFACE; color: $TEXT; border: 1px solid $BORDER;
     border-radius: 8px; padding: 12px; }
